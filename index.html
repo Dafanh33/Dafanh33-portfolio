@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dafa Novran Hasjrullah — Portofolio | Programming, IoT, Networking, AI & Cybersecurity</title>
+  <meta name="description" content="Portofolio resmi Dafa Novran Hasjrullah — Mahasiswa Sarjana Terapan Teknologi Rekayasa Internet UGM (IPK 3,81). Proyek IoT SmartBroiler, Safina ASV, SWIFT, WEFY, Sistem Tanda Tangan Digital, serta pengalaman AI, Networking, dan Cybersecurity." />
+  <meta name="theme-color" content="#040814" />
+  <meta property="og:title" content="Dafa Novran Hasjrullah — Tech & IoT Portfolio" />
+  <meta property="og:description" content="Programming | Networking | IoT | AI | Cybersecurity — Mahasiswa Teknologi Rekayasa Internet, Sekolah Vokasi UGM." />
+  <meta property="og:type" content="website" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#hero">Langsung ke konten</a>
+  <div class="cyber-bg" aria-hidden="true"></div>
+  <div class="cyber-grid" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Beranda Dafa Novran Hasjrullah">
+        <span class="brand-mark">DN</span>
+        <span>Dafa Novran<span style="color: var(--accent-cyan);">.</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navigasi utama">
+        <a href="#tentang" class="nav-link" data-i18n="nav.about">Tentang Saya</a>
+        <a href="#keahlian" class="nav-link" data-i18n="nav.skills">Keahlian</a>
+        <a href="#proyek" class="nav-link" data-i18n="nav.projects">Proyek</a>
+        <a href="#pengalaman" class="nav-link" data-i18n="nav.experience">Pengalaman & Prestasi</a>
+        <a href="#sertifikasi" class="nav-link" data-i18n="nav.certifications">Sertifikasi</a>
+        <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-toggle" role="group" aria-label="Pilih bahasa">
+          <button type="button" class="lang-btn active" data-lang="id" aria-pressed="true">ID</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="https://github.com/Dafanh33" target="_blank" rel="noopener noreferrer" class="icon-btn nav-social-desktop" aria-label="GitHub Dafanh33" title="GitHub: Dafanh33">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/dafa-novran-hasjrullah" target="_blank" rel="noopener noreferrer" class="icon-btn nav-social-desktop" aria-label="LinkedIn dafa-novran-hasjrullah" title="LinkedIn: dafa-novran-hasjrullah">
+          <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+        </a>
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka menu" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobileDrawer" aria-label="Menu seluler">
+    <a href="#tentang" class="nav-link" data-i18n="nav.about">Tentang Saya</a>
+    <a href="#keahlian" class="nav-link" data-i18n="nav.skills">Keahlian</a>
+    <a href="#proyek" class="nav-link" data-i18n="nav.projects">Proyek</a>
+    <a href="#pengalaman" class="nav-link" data-i18n="nav.experience">Pengalaman & Prestasi</a>
+    <a href="#sertifikasi" class="nav-link" data-i18n="nav.certifications">Sertifikasi</a>
+    <a href="#kontak" class="nav-link" data-i18n="nav.contact">Kontak</a>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="container hero-grid">
+        <div class="reveal">
+          <div class="status-pill">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="hero.badge">Mahasiswa Teknologi Rekayasa Internet • UGM</span>
+          </div>
+
+          <p class="hero-greeting" data-i18n="hero.greeting">Halo, saya</p>
+          <h1 class="hero-title">
+            <span class="gradient-text">Dafa Novran Hasjrullah</span>
+          </h1>
+
+          <div class="hero-domains" aria-label="Bidang Keahlian">
+            <span class="domain-chip">PROGRAMMING</span>
+            <span class="domain-chip">NETWORKING</span>
+            <span class="domain-chip">IoT</span>
+            <span class="domain-chip">AI</span>
+            <span class="domain-chip">CYBERSECURITY</span>
+          </div>
+
+          <p class="hero-subtitle" data-i18n="hero.subtitle">
+            Mahasiswa Sarjana Terapan Teknologi Rekayasa Internet, Sekolah Vokasi, Universitas Gadjah Mada (IPK 3,81). Berfokus pada pengembangan sistem Internet of Things (IoT), kecerdasan artifisial, jaringan komputer, web engineering, dan keamanan siber.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#proyek" class="btn btn-primary">
+              <span data-i18n="hero.ctaProjects">Jelajahi Proyek</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="https://smartbroiler.duckdns.org/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary" data-smartbroiler-demo="true">
+              <span data-i18n="hero.ctaSmartBroiler">Demo SmartBroiler</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+            </a>
+            <a href="#kontak" class="btn btn-ghost" data-i18n="hero.ctaContact">Hubungi Saya</a>
+          </div>
+
+          <div class="hero-socials">
+            <a href="https://github.com/Dafanh33" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
+              <span>github.com/Dafanh33</span>
+            </a>
+            <a href="https://www.linkedin.com/in/dafa-novran-hasjrullah" target="_blank" rel="noopener noreferrer" class="social-pill">
+              <svg class="icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 012 2v14a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h14m-.5 15.5v-5.3a3.26 3.26 0 00-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 011.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 001.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 00-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              <span>in/dafa-novran-hasjrullah</span>
+            </a>
+          </div>
+        </div>
+
+        <aside class="card telemetry-panel reveal" aria-label="Ringkasan profil teknis">
+          <div class="terminal-bar">
+            <div class="terminal-dots" aria-hidden="true">
+              <span class="dot-red"></span>
+              <span class="dot-amber"></span>
+              <span class="dot-green"></span>
+            </div>
+            <span class="terminal-title" data-i18n="hero.terminalTitle">dafa@ugm-dtedi:~</span>
+          </div>
+          <div class="terminal-body">
+            <div><span class="cmd-line">$</span> cat profile.json</div>
+            <div>{</div>
+            <div>&nbsp;&nbsp;<span class="cmd-key">"campus"</span>: <span class="cmd-val">"SV UGM — DTEDI"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="cmd-key">"major"</span>: <span class="cmd-val">"Teknologi Rekayasa Internet"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="cmd-key">"base"</span>: <span class="cmd-val">"Sleman, DIY / Pesisir Selatan"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="cmd-key">"smartbroiler"</span>: <span class="cmd-live">"online (smartbroiler.duckdns.org)"</span>,</div>
+            <div>&nbsp;&nbsp;<span class="cmd-key">"teams"</span>: <span class="cmd-val">["GRMT KRSTI", "Safina ASV (KKI)"]</span></div>
+            <div>}</div>
+          </div>
+          <div class="stats-grid">
+            <div class="stat-box">
+              <div class="stat-value">3.81</div>
+              <div class="stat-label" data-i18n="hero.statGpaLabel">IPK Sementara</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">104</div>
+              <div class="stat-label" data-i18n="hero.statCreditsLabel">SKS Ditempuh</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">#110/470</div>
+              <div class="stat-label" data-i18n="hero.statCtfLabel">Peringkat CTFtime 2025</div>
+            </div>
+            <div class="stat-box">
+              <div class="stat-value">5 Pilar</div>
+              <div class="stat-label" data-i18n="hero.statFocusLabel">Bidang Inti</div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="about.eyebrow">01 // PROFIL & PENDIDIKAN</span>
+          <h2 class="section-title" data-i18n="about.title">Tentang Saya</h2>
+          <p class="section-lead" data-i18n="about.lead">
+            Menggabungkan rekayasa perangkat keras IoT, arsitektur jaringan, pemrograman AI, dan pengujian keamanan aplikasi.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-stack">
+            <article class="card about-bio-card reveal">
+              <p data-i18n="about.bio1"></p>
+              <p data-i18n="about.bio2"></p>
+            </article>
+
+            <article class="card edu-card reveal">
+              <h3 class="subcard-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                <span data-i18n="about.eduTitle">Riwayat Pendidikan</span>
+              </h3>
+              <div id="educationContainer"></div>
+            </article>
+          </div>
+
+          <div class="about-stack">
+            <article class="card edu-card reveal">
+              <h3 class="subcard-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+                <span data-i18n="about.certTitle">Sertifikasi & Pelatihan</span>
+              </h3>
+              <div id="certificationContainer"></div>
+            </article>
+
+            <article class="card edu-card reveal">
+              <h3 class="subcard-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                <span data-i18n="about.softTitle">Soft Skills & Kolaborasi</span>
+              </h3>
+              <div class="tag-cloud" id="softSkillsContainer"></div>
+            </article>
+
+            <article class="card edu-card reveal">
+              <h3 class="subcard-title">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                <span data-i18n="about.interestTitle">Minat & Ketertarikan</span>
+              </h3>
+              <div class="tag-cloud" id="interestsContainer"></div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills Section -->
+    <section id="keahlian" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="skills.eyebrow">02 // KOMPETENSI TEKNIS</span>
+          <h2 class="section-title" data-i18n="skills.title">Keahlian Teknis</h2>
+          <p class="section-lead" data-i18n="skills.lead">
+            Lima pilar keahlian utama yang dibangun melalui proyek akademik, riset kompetisi, praktikum laboratorium, dan sertifikasi industri.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <div class="filter-pills" id="skillFilterPills" role="tablist" aria-label="Filter keahlian teknis">
+            <button type="button" class="filter-btn active" data-skill-filter="all" data-i18n="skills.filterAll">Semua Pilar</button>
+            <button type="button" class="filter-btn" data-skill-filter="programming">Programming</button>
+            <button type="button" class="filter-btn" data-skill-filter="iot">IoT</button>
+            <button type="button" class="filter-btn" data-skill-filter="networking">Networking</button>
+            <button type="button" class="filter-btn" data-skill-filter="ai">AI</button>
+            <button type="button" class="filter-btn" data-skill-filter="cybersecurity">Cybersecurity</button>
+          </div>
+          <span class="term-hint" data-i18n="skills.termHint">Istilah teknis ditampilkan dalam bahasa Inggris standar industri.</span>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Featured Projects Section -->
+    <section id="proyek" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="projects.eyebrow">03 // KARYA & INOVASI</span>
+          <h2 class="section-title" data-i18n="projects.title">Proyek Unggulan</h2>
+          <p class="section-lead" data-i18n="projects.lead">
+            Lima proyek utama di bidang IoT, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, front-end web, dan keamanan informasi.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <div class="filter-pills" id="projectFilterPills" role="tablist" aria-label="Filter proyek">
+            <button type="button" class="filter-btn active" data-project-filter="all" data-i18n="projects.filterAll">Semua</button>
+            <button type="button" class="filter-btn" data-project-filter="IoT">IoT</button>
+            <button type="button" class="filter-btn" data-project-filter="AI">AI</button>
+            <button type="button" class="filter-btn" data-project-filter="Networking">Networking</button>
+            <button type="button" class="filter-btn" data-project-filter="Programming">Programming</button>
+            <button type="button" class="filter-btn" data-project-filter="Cybersecurity">Cybersecurity</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="featuredProjectsGrid"></div>
+
+        <div class="other-projects-wrap reveal">
+          <h3 class="other-projects-heading" data-i18n="projects.otherTitle">Proyek Akademik & Eksplorasi Lainnya</h3>
+          <div class="other-projects-grid" id="additionalProjectsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Academic Experience & Achievements Section -->
+    <section id="pengalaman" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="experience.eyebrow">04 // REKAM JEJAK</span>
+          <h2 class="section-title" data-i18n="experience.title">Pengalaman Akademik & Prestasi</h2>
+          <p class="section-lead" data-i18n="experience.lead">
+            Peran akademik, keterlibatan tim riset UGM, kontribusi organisasi, serta capaian kompetisi tingkat kampus hingga internasional.
+          </p>
+        </div>
+
+        <div class="exp-layout">
+          <div class="reveal">
+            <div class="tabs-bar" role="tablist" aria-label="Kategori pengalaman">
+              <button type="button" class="tab-btn active" data-exp-tab="academic" data-i18n="experience.tabAcademic">Akademik, Riset & Organisasi</button>
+              <button type="button" class="tab-btn" data-exp-tab="work" data-i18n="experience.tabWork">Pengalaman Kerja & Pengabdian</button>
+            </div>
+            <div class="timeline" id="experienceTimeline"></div>
+          </div>
+
+          <aside class="card achievements-panel reveal">
+            <h3 class="subcard-title">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              <span data-i18n="experience.achievementsTitle">Prestasi & Penghargaan</span>
+            </h3>
+            <div class="achievement-list" id="achievementsList"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Badges Section -->
+    <section id="sertifikasi" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="certificationsSection.eyebrow">05 // CERTIFICATIONS &amp; BADGES</span>
+          <h2 class="section-title" data-i18n="certificationsSection.title">Certifications &amp; Badges</h2>
+          <p class="section-lead" data-i18n="certificationsSection.lead">
+            17 sertifikat kompetensi dan pelatihan resmi dari Cisco Networking Academy serta Huawei ICT Academy (2024–2026).
+          </p>
+        </div>
+
+        <div class="filter-bar reveal">
+          <div class="filter-pills" id="certFilterPills" role="tablist" aria-label="Filter sertifikasi">
+            <button type="button" class="filter-btn active" data-cert-filter="all" data-i18n="certificationsSection.filterAll">Semua</button>
+            <button type="button" class="filter-btn" data-cert-filter="cisco" data-i18n="certificationsSection.filterCisco">Cisco Networking Academy</button>
+            <button type="button" class="filter-btn" data-cert-filter="huawei" data-i18n="certificationsSection.filterHuawei">Huawei ICT Academy</button>
+          </div>
+          <span class="term-hint" id="certCountBadge">17 Credentials</span>
+        </div>
+
+        <div class="certs-grid" id="certsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="kontak" class="section">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow" data-i18n="contact.eyebrow">06 // KOLABORASI &amp; KONTAK</span>
+          <h2 class="section-title" data-i18n="contact.title">Mari Terhubung</h2>
+          <p class="section-lead" data-i18n="contact.lead">
+            Terbuka untuk peluang magang, kolaborasi proyek IoT/AI/Web, riset keamanan siber, maupun diskusi teknologi.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="card contact-card reveal">
+            <h3 class="subcard-title">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span data-i18n="contact.infoTitle">Saluran Langsung</span>
+            </h3>
+
+            <div class="contact-list">
+              <a href="mailto:dafanovranhasjrullah2003@mail.ugm.ac.id" class="contact-row">
+                <span class="contact-icon">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">EMAIL</span>
+                  <div class="contact-val">dafanovranhasjrullah2003@mail.ugm.ac.id</div>
+                </span>
+              </a>
+
+              <a href="https://wa.me/6282283125230" target="_blank" rel="noopener noreferrer" class="contact-row">
+                <span class="contact-icon">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">WHATSAPP / TELEPON</span>
+                  <div class="contact-val">+62 822-8312-5230</div>
+                </span>
+              </a>
+
+              <div class="contact-row">
+                <span class="contact-icon">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                </span>
+                <span>
+                  <span class="contact-label">LOKASI</span>
+                  <div class="contact-val">Sleman, DI Yogyakarta • Pesisir Selatan, Sumbar</div>
+                </span>
+              </div>
+            </div>
+
+            <h3 class="subcard-title" style="margin-bottom: 12px;">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              <span data-i18n="contact.socialTitle">Jejaring & Demo Aktif</span>
+            </h3>
+            <div class="quick-links-grid">
+              <a href="https://github.com/Dafanh33" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub (Dafanh33)</a>
+              <a href="https://www.linkedin.com/in/dafa-novran-hasjrullah" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">LinkedIn</a>
+              <a href="https://www.instagram.com/dafa_nh33" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">Instagram (@dafa_nh33)</a>
+              <a href="https://smartbroiler.duckdns.org/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-smartbroiler-demo="true">SmartBroiler Demo</a>
+            </div>
+          </div>
+
+          <div class="card contact-card reveal">
+            <h3 class="subcard-title">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              <span data-i18n="contact.formTitle">Kirim Pesan Cepat</span>
+            </h3>
+            <form id="contactForm">
+              <div class="form-group">
+                <label for="senderName" data-i18n="contact.nameLabel">Nama Lengkap</label>
+                <input id="senderName" type="text" class="form-control" required data-i18n-placeholder="contact.namePlaceholder" placeholder="Masukkan nama Anda" />
+              </div>
+              <div class="form-group">
+                <label for="senderEmail" data-i18n="contact.emailLabel">Alamat Email</label>
+                <input id="senderEmail" type="email" class="form-control" required data-i18n-placeholder="contact.emailPlaceholder" placeholder="nama@perusahaan.com" />
+              </div>
+              <div class="form-group">
+                <label for="senderSubject" data-i18n="contact.subjectLabel">Subjek</label>
+                <input id="senderSubject" type="text" class="form-control" required data-i18n-placeholder="contact.subjectPlaceholder" placeholder="Misal: Peluang Magang IoT / Web Engineer" />
+              </div>
+              <div class="form-group">
+                <label for="senderMessage" data-i18n="contact.messageLabel">Pesan</label>
+                <textarea id="senderMessage" class="form-control" required data-i18n-placeholder="contact.messagePlaceholder" placeholder="Tuliskan detail kebutuhan atau kolaborasi..."></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="submit" class="btn btn-primary" data-i18n="contact.sendBtn">Kirim via Email</button>
+                <button type="button" class="btn btn-ghost" id="copyEmailBtn" data-i18n="contact.copyBtn">Salin Info Kontak</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Banner Section -->
+    <section id="penutup" class="closing-banner" aria-labelledby="closingTitle">
+      <img
+        src="assets/Dafanh-almamater.jpeg"
+        alt="Dafa Novran Hasjrullah mengenakan jas almamater Universitas Gadjah Mada"
+        class="closing-bg-img"
+        loading="lazy"
+      />
+      <div class="closing-overlay" aria-hidden="true"></div>
+      <div class="container closing-content reveal">
+        <span class="eyebrow" data-i18n="closing.eyebrow">UNIVERSITAS GADJAH MADA • TEKNOLOGI REKAYASA INTERNET</span>
+        <h2 class="closing-title" id="closingTitle" data-i18n="closing.title">TERIMAKASIH</h2>
+        <p class="closing-subtitle" data-i18n="closing.subtitle">
+          Terima kasih telah mengunjungi portofolio saya. Senang dapat terhubung untuk berkolaborasi di bidang IoT, Artificial Intelligence, Jaringan, maupun Keamanan Siber.
+        </p>
+        <a href="#hero" class="btn btn-secondary btn-sm">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m18 15-6-6-6 6"/></svg>
+          <span data-i18n="closing.backToTop">Kembali ke Atas</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>© <span id="currentYear"></span> <strong>Dafa Novran Hasjrullah</strong>. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="project-badge" id="modalBadge"></span>
+          <h3 class="project-title" id="modalTitle" style="margin-top: 10px;"></h3>
+          <p class="project-subtitle" id="modalSubtitle"></p>
+        </div>
+        <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Tutup dialog">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Certificate Credential Viewer Modal -->
+  <div class="modal-backdrop" id="certModal" role="dialog" aria-modal="true" aria-labelledby="certModalTitle">
+    <div class="modal-dialog cert-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="cert-modal-meta-row">
+            <span class="project-badge" id="certModalIssuer"></span>
+            <span class="period-badge" id="certModalDate"></span>
+          </div>
+          <h3 class="project-title" id="certModalTitle" style="margin-top: 10px;"></h3>
+          <p class="project-meta" id="certModalCredId" style="margin-top: 4px;"></p>
+        </div>
+        <button type="button" class="icon-btn" id="closeCertModalBtn" aria-label="Tutup sertifikat">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+      <div class="cert-modal-stage">
+        <img id="certModalImg" src="" alt="" />
+      </div>
+      <div class="cert-modal-footer">
+        <a id="certModalPdfLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="display: none;">
+          <span data-i18n="certificationsSection.openPdf">Buka PDF Asli</span>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm" id="closeCertModalFooterBtn" data-i18n="certificationsSection.closeModal">Tutup</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SmartBroiler Demo Credential Notice Modal -->
+  <div class="modal-backdrop" id="smartbroilerModal" role="dialog" aria-modal="true" aria-labelledby="smartbroilerModalTitle">
+    <div class="modal-dialog smartbroiler-modal-dialog">
+      <div class="modal-head">
+        <div>
+          <span class="project-badge live">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span data-i18n="smartbroilerModal.badge">Akses Dashboard Broilabs</span>
+          </span>
+          <h3 class="project-title" id="smartbroilerModalTitle" style="margin-top: 10px;" data-i18n="smartbroilerModal.title">Akses Akun Demo SmartBroiler</h3>
+        </div>
+        <button type="button" class="icon-btn" id="closeSmartBroilerBtn" aria-label="Tutup dialog">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <p style="color: var(--text-secondary);" data-i18n="smartbroilerModal.desc">
+          Silakan gunakan kredensial akun demo berikut untuk masuk ke dashboard Broilabs:
+        </p>
+
+        <div class="cred-box">
+          <div class="cred-row">
+            <div class="cred-info">
+              <span class="cred-label" data-i18n="smartbroilerModal.usernameLabel">Username</span>
+              <code class="cred-value">peternak</code>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm cred-copy-btn" data-copy-cred="peternak">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span data-i18n="smartbroilerModal.copyBtn">Salin</span>
+            </button>
+          </div>
+
+          <div class="cred-row">
+            <div class="cred-info">
+              <span class="cred-label" data-i18n="smartbroilerModal.passwordLabel">Password</span>
+              <code class="cred-value">peternak123</code>
+            </div>
+            <button type="button" class="btn btn-ghost btn-sm cred-copy-btn" data-copy-cred="peternak123">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
+              <span data-i18n="smartbroilerModal.copyBtn">Salin</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="smartbroiler-modal-actions">
+          <button type="button" class="btn btn-ghost" id="cancelSmartBroilerBtn" data-i18n="smartbroilerModal.cancel">Batal</button>
+          <a href="https://smartbroiler.duckdns.org/" target="_blank" rel="noopener noreferrer" class="btn btn-primary" id="proceedSmartBroilerBtn" data-i18n="smartbroilerModal.proceed">
+            Lanjut ke Demo SmartBroiler →
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
