@@ -77,7 +77,7 @@ window.PORTFOLIO_DATA = {
         eyebrow: "03 // KARYA & INOVASI",
         title: "Proyek Unggulan",
         lead:
-          "Lima proyek utama di bidang IoT, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, front-end web, dan keamanan informasi.",
+          "Enam proyek utama di bidang IoT, pengembangan web full-stack, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, OOP desktop, dan keamanan informasi.",
         otherTitle: "Proyek Akademik & Eksplorasi Lainnya",
         btnDetail: "Detail Proyek",
         btnDemo: "Buka Demo",
@@ -210,7 +210,7 @@ window.PORTFOLIO_DATA = {
         eyebrow: "03 // FEATURED WORK",
         title: "Featured Projects",
         lead:
-          "Five flagship projects spanning IoT monitoring, Autonomous Surface Vessel (AI), smart water quality telemetry, front-end web forecasting, and digital security.",
+          "Six flagship projects spanning IoT monitoring, full-stack web portals, Autonomous Surface Vessel (AI), smart water quality telemetry, OOP apps, and digital security.",
         otherTitle: "Additional Academic Projects",
         btnDetail: "Project Details",
         btnDemo: "Live Demo",
@@ -432,7 +432,7 @@ window.PORTFOLIO_DATA = {
         en: "Artificial intelligence and autonomous control programming for Autonomous Surface Vessels (ASV) and humanoid robots."
       },
       items: [
-        { name: "Autonomous Surface Vessel (ASV)", note: { id: "Sistem kendali AI Safina (Safinah One) - KKI", en: "Safina (Safinah One) AI control - KKI" } },
+        { name: "Autonomous Surface Vessel (ASV)", note: { id: "Sistem kendali AI Safina (Safinah One) - Gamantaray UGM", en: "Safina (Safinah One) AI control - Gamantaray UGM" } },
         { name: "Humanoid Robotics Programming", note: { id: "Team Alfan (KRSTI) - Gadjah Mada Robotika Team", en: "Team Alfan (KRSTI) - UGM Robotics" } },
         { name: "Control & Decision Logic", note: { id: "Pemrograman sistem kendali otomatis", en: "Automated control systems logic" } },
         { name: "Data & Anomaly Modeling", note: { id: "Analisis data kualitas air & tanda tangan digital", en: "Water quality & signature forgery analysis" } }
@@ -493,6 +493,105 @@ window.PORTFOLIO_DATA = {
       },
       demos: [
         { label: "smartbroiler.duckdns.org", url: "https://smartbroiler.duckdns.org/" }
+      ],
+      thumbnail: "assets/SmartBroiler/dok3.jpg",
+      media: [
+        {
+          type: "image",
+          src: "assets/SmartBroiler/dok3.jpg",
+          caption: {
+            id: "Pengujian dan kalibrasi node sensor suhu, kelembapan, serta amonia langsung di dalam kandang ayam broiler",
+            en: "Testing and calibrating temperature, humidity, and ammonia sensor nodes inside the broiler poultry coop"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/SmartBroiler/dok1.jpg",
+          caption: {
+            id: "Konfigurasi gateway jaringan & pemantauan telemetri SmartBroiler di lapangan bersama pembimbing",
+            en: "Field network gateway configuration & live SmartBroiler telemetry check with supervisor"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/SmartBroiler/dok2.jpg",
+          caption: {
+            id: "Tim proyek SmartBroiler UGM bersama pengelola peternakan Sulasto Farm di Yogyakarta",
+            en: "UGM SmartBroiler project team with the Sulasto Farm poultry owner in Yogyakarta"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/SmartBroiler/dok4.jpg",
+          caption: {
+            id: "Koordinasi tim dan uji konektivitas perangkat IoT SmartBroiler pada lokasi peternakan",
+            en: "Team coordination and IoT connectivity testing on-site at the poultry farm"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/SmartBroiler/dok5.jpg",
+          caption: {
+            id: "Board mikrokontroler Mappi32 (ESP32 + LoRa RF96) sebagai pengolah dan pengirim data sensor",
+            en: "Mappi32 (ESP32 + LoRa RF96) microcontroller board powering sensor acquisition and telemetry"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/SmartBroiler/dok6.jpg",
+          caption: {
+            id: "Perakitan rangkaian PCB perfboard, wiring sensor, dan modul Micro SD Card data logger",
+            en: "Custom perfboard wiring, sensor integration, and Micro SD Card local data logger module"
+          }
+        }
+      ]
+    },
+    {
+      id: "wisata-mandeh",
+      title: "Sistem Informasi Terpadu Wisata Mandeh",
+      subtitle: {
+        id: "Portal Pariwisata Nagari Sungai Nyalo – Mandeh (Proker KKN)",
+        en: "Nagari Sungai Nyalo – Mandeh Tourism Portal (KKN Project)"
+      },
+      category: "Programming & AI",
+      tags: ["Proker KKN", "Full-Stack Web", "AI Budget", "Live Radar", "E-Retribusi QRIS", "Vercel"],
+      role: "Full-Stack Web Developer (Proker KKN)",
+      period: "2026",
+      affiliation: "Nagari Sungai Nyalo – Mandeh, Kab. Pesisir Selatan • Program Kerja KKN",
+      featured: true,
+      highlightBadge: {
+        id: "Live Proker KKN",
+        en: "Live KKN Project"
+      },
+      summary: {
+        id: "Website sistem informasi pariwisata terpadu untuk Nagari Sungai Nyalo – Mandeh (100 Besar ADWI 2024) dengan katalog destinasi, E-Retribusi QRIS, pre-order wahana, Live Radar darat & laut, dan kalkulator AI Budget.",
+        en: "Integrated tourism portal for Nagari Sungai Nyalo – Mandeh (ADWI 2024 Top 100) featuring destination catalogs, QRIS E-Retribution, attraction pre-ordering, live land & sea radar, and an AI Budget planner."
+      },
+      details: {
+        id: [
+          "Merancang dan membangun portal web pariwisata terpadu untuk Nagari Sungai Nyalo – Mandeh, Kec. Koto XI Tarusan, Kab. Pesisir Selatan, Sumatera Barat sebagai program kerja KKN.",
+          "Menyediakan Katalog Wisata lintas kategori (Wisata Bukit, Pantai & Pulau, Desa Budaya, Penginapan, Kuliner Lokal, Tiket Boat & Wahana Air), Pos Gerbang & Admin, serta fitur Pre-Order Wahana.",
+          "Mengintegrasikan kalkulator Hitung AI Budget sesuai jumlah peserta dan anggaran, Live Radar darat & laut aktif, E-Retribusi QRIS resmi, serta layanan pengaduan pungli Pokdarwis."
+        ],
+        en: [
+          "Designed and deployed an integrated tourism portal for Nagari Sungai Nyalo – Mandeh, Koto XI Tarusan, Pesisir Selatan, West Sumatra as a Community Service (KKN) initiative.",
+          "Built a multi-category Tourism Catalog (hills, beaches & islands, cultural village, lodging, local culinary, boat & water rides), Gate & Admin Console, and Attraction Pre-Order workflow.",
+          "Integrated an AI Budget estimator based on group size and budget, active Live Land & Sea Radar, official QRIS E-Retribution, and a Pokdarwis anti-extortion reporting channel."
+        ]
+      },
+      demos: [
+        { label: "wisatamandehpessel.vercel.app", url: "https://wisatamandehpessel.vercel.app/" }
+      ],
+      thumbnail: "assets/WisataMandeh/dok1.jpg",
+      media: [
+        {
+          type: "image",
+          src: "assets/WisataMandeh/dok1.jpg",
+          caption: {
+            id: "Antarmuka beranda portal Wisata Mandeh — Katalog Wisata, Live Radar, E-Retribusi QR & AI Budget",
+            en: "Wisata Mandeh portal homepage — Tourism Catalog, Live Radar, QR E-Retribution & AI Budget"
+          }
+        }
       ]
     },
     {
@@ -503,29 +602,29 @@ window.PORTFOLIO_DATA = {
         en: "Full-Stack & AI Control System for Autonomous Surface Vessel"
       },
       category: "AI",
-      tags: ["AI", "ASV", "Full-Stack", "Autonomous Control", "KKI"],
+      tags: ["AI", "ASV", "Full-Stack", "Autonomous Control", "Gamantaray UGM"],
       role: "Programmer Full-Stack & AI",
-      period: "Nov 2026 – Des 2026",
-      affiliation: "Gadjah Mada Marine and Naval Technology Advanced Research Activity (KKI)",
+      period: "Nov 2025 – Des 2025",
+      affiliation: "Magang Pembuatan Kapal Cepat Tanpa Awak Robotik (Gamantaray UGM) • Yogyakarta",
       featured: true,
       highlightBadge: {
-        id: "Kompetisi Kapal Indonesia",
-        en: "National Marine Research"
+        id: "Magang • Gamantaray UGM",
+        en: "Internship • Gamantaray UGM"
       },
       summary: {
-        id: "Pengembangan sistem kendali cerdas dan pemrograman full-stack pada kapal kendali otomatis (ASV) Safinah One untuk kompetisi KKI.",
-        en: "Full-stack software and artificial intelligence control development for the Safinah One Autonomous Surface Vessel (ASV) competing in KKI."
+        id: "Pengembangan sistem kendali cerdas dan pemrograman full-stack pada kapal cepat tanpa awak robotik (ASV) Safinah One dalam program magang bersama tim Gamantaray UGM.",
+        en: "Full-stack software and artificial intelligence control development for the Safinah One Autonomous Surface Vessel (ASV) during an unmanned robotic vessel internship with Gamantaray UGM."
       },
       details: {
         id: [
-          "Mengembangkan modul pemrograman dan kecerdasan artifisial pada sistem kendali Safina (Safinah One).",
-          "Berfokus pada kategori Autonomous Surface Vessel (ASV) atau kapal kendali otomatis untuk navigasi dan misi kompetisi KKI.",
-          "Mengintegrasikan alur kendali full-stack antara pemrosesan kecerdasan artifisial dengan sistem aktuasi kapal."
+          "Mengembangkan modul pemrograman dan kecerdasan artifisial pada sistem kendali Safina (Safinah One) dalam program Magang Pembuatan Kapal Cepat Tanpa Awak Robotik (Gamantaray UGM).",
+          "Berfokus pada kategori Autonomous Surface Vessel (ASV) atau kapal kendali otomatis untuk navigasi otonom dan uji performa di perairan.",
+          "Mengintegrasikan alur kendali full-stack antara pemrosesan kecerdasan artifisial, telemetri ArduPilot, dan sistem aktuasi kapal."
         ],
         en: [
-          "Engineered full-stack control software and artificial intelligence modules for the Safina (Safinah One) marine platform.",
-          "Targeted the Autonomous Surface Vessel (ASV) competition category for autonomous navigation and mission execution in KKI.",
-          "Integrated AI decision pipelines with vessel telemetry and actuation control layers."
+          "Engineered full-stack control software and artificial intelligence modules for the Safina (Safinah One) platform during the Unmanned Robotic Fast Vessel Internship with Gamantaray UGM.",
+          "Focused on Autonomous Surface Vessel (ASV) navigation logic and field water trials.",
+          "Integrated AI decision pipelines with ArduPilot telemetry and vessel actuation control layers."
         ]
       },
       demos: [],

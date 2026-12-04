@@ -23,9 +23,10 @@ Website portofolio modern, responsif, dan bertema gelap (cyber-blue) dalam Bahas
 
 - **Dwibahasa (`ID` / `EN`)**: Default Bahasa Indonesia dengan istilah teknis Bahasa Inggris standar industri, plus tombol switch ke Bahasa Inggris penuh.
 - **5 Pilar Keahlian Teknis**: Programming, IoT, Networking, AI, dan Cybersecurity dengan filter interaktif.
-- **5 Proyek Unggulan + Modal Detail**:
-  - **SmartBroiler** (beserta tautan demo aktif: `https://smartbroiler.duckdns.org/`)
-  - **Safina ASV (Safinah One)** — Autonomous Surface Vessel (KKI)
+- **6 Proyek Unggulan + Modal Detail**:
+  - **SmartBroiler** (dokumentasi foto lapangan & tautan demo aktif: `https://smartbroiler.duckdns.org/`)
+  - **Sistem Informasi Terpadu Wisata Mandeh** (Proker KKN — `https://wisatamandehpessel.vercel.app/`)
+  - **Safina ASV (Safinah One)** — Magang Pembuatan Kapal Cepat Tanpa Awak Robotik (Gamantaray UGM)
   - **SWIFT** — Smart Water Integrated Flow and Turbidity Technology
   - **WEFY** — Aplikasi Web Prakiraan Cuaca Mingguan
   - **Sistem Tanda Tangan Digital Cerdas** — Deteksi tanda tangan palsu berbasis Linux
