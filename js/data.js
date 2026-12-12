@@ -77,7 +77,7 @@ window.PORTFOLIO_DATA = {
         eyebrow: "03 // KARYA & INOVASI",
         title: "Proyek Unggulan",
         lead:
-          "Enam proyek utama di bidang IoT, pengembangan web full-stack, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, OOP desktop, dan keamanan informasi.",
+          "Delapan proyek utama di bidang IoT, ekosistem digital nagari berbasis Next.js & PostgreSQL, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, OOP desktop, dan keamanan informasi.",
         otherTitle: "Proyek Akademik & Eksplorasi Lainnya",
         btnDetail: "Detail Proyek",
         btnDemo: "Buka Demo",
@@ -86,6 +86,7 @@ window.PORTFOLIO_DATA = {
         galleryTitle: "Dokumentasi & Media Proyek",
         linksTitle: "Tautan & Arsip Eksternal",
         sourceTitle: "Kode Sumber & Arsitektur (WEFY_PBO)",
+        demoAccountTitle: "Akses Akun Demo Admin",
         mediaCountPhoto: "Foto",
         mediaCountVideo: "Video"
       },
@@ -210,7 +211,7 @@ window.PORTFOLIO_DATA = {
         eyebrow: "03 // FEATURED WORK",
         title: "Featured Projects",
         lead:
-          "Six flagship projects spanning IoT monitoring, full-stack web portals, Autonomous Surface Vessel (AI), smart water quality telemetry, OOP apps, and digital security.",
+          "Eight flagship projects spanning IoT monitoring, Next.js & PostgreSQL smart village ecosystems, Autonomous Surface Vessel (AI), smart water quality telemetry, OOP apps, and digital security.",
         otherTitle: "Additional Academic Projects",
         btnDetail: "Project Details",
         btnDemo: "Live Demo",
@@ -219,6 +220,7 @@ window.PORTFOLIO_DATA = {
         galleryTitle: "Project Documentation & Media",
         linksTitle: "External Links & Archives",
         sourceTitle: "Source Code & Architecture (WEFY_PBO)",
+        demoAccountTitle: "Demo Admin Account Access",
         mediaCountPhoto: "Photos",
         mediaCountVideo: "Video"
       },
@@ -542,6 +544,210 @@ window.PORTFOLIO_DATA = {
           caption: {
             id: "Perakitan rangkaian PCB perfboard, wiring sensor, dan modul Micro SD Card data logger",
             en: "Custom perfboard wiring, sensor integration, and Micro SD Card local data logger module"
+          }
+        }
+      ]
+    },
+    {
+      id: "tapak-koto",
+      title: "Portal Smart Nagari Tapak Koto",
+      subtitle: {
+        id: "Ekosistem Digital Terpadu 7 Nagari Kecamatan IV Koto, Kab. Agam",
+        en: "Integrated Smart Ecosystem for 7 Nagari in IV Koto District, Agam"
+      },
+      category: "Programming & AI",
+      tags: ["Next.js", "React", "Tailwind CSS", "Prisma ORM", "Neon PostgreSQL", "Leaflet.js", "Gemini AI"],
+      role: "Full-Stack Web & AI Engineer (KKN-PPM UGM)",
+      period: "KKN-PPM UGM 2027",
+      affiliation: "KKN-PPM UGM Periode II 2027 • Kecamatan IV Koto, Kab. Agam, Sumatera Barat",
+      featured: true,
+      highlightBadge: {
+        id: "Live Proker KKN",
+        en: "Live KKN Project"
+      },
+      summary: {
+        id: "Ekosistem digital terpadu untuk 7 Nagari di Kecamatan IV Koto, Kabupaten Agam, Sumatera Barat. Mencakup integrasi pariwisata berbasis digital, katalog UMKM mandiri dengan transaksi langsung WhatsApp, Live Map Tracer ala transportasi online, pusat mitigasi & rambu evakuasi bencana standar BNPB, cuaca real-time Open-Meteo, serta asisten virtual kontekstual (\"Uda AI\") berbasis Gemini.",
+        en: "Integrated digital ecosystem for 7 Nagari in IV Koto District, Agam Regency, West Sumatra. Covers digital tourism integration, self-service MSME catalog with direct WhatsApp checkout, ride-hailing style Live Map Tracer, BNPB-standard disaster mitigation & evacuation hub, real-time Open-Meteo weather, and contextual Gemini-powered virtual assistant (\"Uda AI\")."
+      },
+      details: {
+        id: [
+          "Membangun ekosistem web terpadu berbasis Next.js, React, Tailwind CSS, Prisma ORM, dan Neon PostgreSQL untuk 7 Nagari di Kecamatan IV Koto, Kabupaten Agam.",
+          "Mengembangkan Peta Pintar (Leaflet.js) dengan Live Map Tracer multi-stop ala transportasi online, integrasi pariwisata digital & E-Ticket QR, serta katalog UMKM mandiri dengan checkout invoice langsung ke WhatsApp.",
+          "Menyediakan Pusat Siaga Bencana berstandar BNPB (status buka-tutup jalur 7 koridor & titik evakuasi), sinkronisasi cuaca real-time Open-Meteo, dashboard analitik admin, serta asisten virtual \"Uda AI\" berbasis Gemini."
+        ],
+        en: [
+          "Built an integrated web ecosystem powered by Next.js, React, Tailwind CSS, Prisma ORM, and Neon PostgreSQL serving 7 Nagari in IV Koto District, Agam Regency.",
+          "Engineered a Leaflet.js Smart Map with multi-stop Live Map Tracer, digital tourism & QR E-Ticketing, and a self-service MSME catalog generating direct WhatsApp checkout invoices.",
+          "Implemented a BNPB-standard Disaster Readiness Hub (7-corridor road status & evacuation points), real-time Open-Meteo weather telemetry, an admin analytics console, and the Gemini-powered \"Uda AI\" assistant."
+        ]
+      },
+      demos: [
+        { label: "tapakkoto.vercel.app", url: "https://tapakkoto.vercel.app/" }
+      ],
+      demoAccount: [
+        { label: { id: "Email Admin", en: "Admin Email" }, value: "admin@tapakkoto.id" },
+        { label: { id: "Password", en: "Password" }, value: "tapakkoto2027" }
+      ],
+      thumbnail: "assets/TapakKoto/dok1.png",
+      media: [
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok1.png",
+          caption: {
+            id: "Beranda Portal Smart Nagari Tapak Koto dengan ticker status live koridor, AI Trip Planner, dan asisten Uda AI",
+            en: "Tapak Koto Smart Nagari homepage featuring live corridor ticker, AI Trip Planner, and Uda AI assistant"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok2.png",
+          caption: {
+            id: "Etalase Warisan Intelektual & Living Heritage Koto Gadang (Kriya Perak 925 & Sulaman Suji Caia)",
+            en: "Koto Gadang Intellectual Heritage & Living Heritage showcase (925 Silver Filigree & Suji Caia Embroidery)"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok3.png",
+          caption: {
+            id: "Peta Pintar Kecamatan IV Koto dengan Live Route Tracer multi-stop, 5 layer spasial, dan status keamanan jalur",
+            en: "IV Koto Smart Map featuring multi-stop Live Route Tracer, 5 spatial layers, and route safety status"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok4.png",
+          caption: {
+            id: "Katalog Pariwisata Terpadu Kecamatan IV Koto dengan pemesanan E-Ticket QR & filter 7 nagari",
+            en: "Integrated Tourism Catalog across 7 Nagari with QR E-Ticket booking and route status"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok5.png",
+          caption: {
+            id: "Katalog Digital & Pre-Order Multi-UMKM (kuliner, kopi, madu hutan) dengan kisah bangkit pascabencana",
+            en: "Multi-MSME Digital Catalog & Pre-Order showcasing local culinary, coffee, and forest honey"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok6.png",
+          caption: {
+            id: "Form Pendaftaran UMKM Mandiri Warga lengkap dengan upload foto produk & verifikasi Admin Nagari",
+            en: "Self-service Citizen MSME Registration modal with product photo upload and Admin verification"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok7.png",
+          caption: {
+            id: "Pusat Siaga Bencana Kecamatan IV Koto (data cuaca real-time Open-Meteo, kontak BPBD/Puskesmas, status 7 koridor)",
+            en: "IV Koto Disaster Readiness Center with real-time Open-Meteo weather, emergency contacts, and corridor table"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok8.png",
+          caption: {
+            id: "Portal Transparansi & Jurnal KKN serta direktori ekosistem 7 Nagari Kecamatan IV Koto",
+            en: "Transparency & KKN Journal portal alongside the 7-Nagari ecosystem footer"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok9.png",
+          caption: {
+            id: "Keranjang Multi-UMKM IV Koto dengan kalkulasi pengiriman & invoice pemesanan langsung via WhatsApp",
+            en: "Multi-MSME Shopping Cart with delivery estimation and direct WhatsApp invoice checkout"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/TapakKoto/dok10.png",
+          caption: {
+            id: "Dashboard Admin & Analitik IV Koto untuk monitoring perputaran UMKM, kunjungan wisata, dan moderasi laporan",
+            en: "IV Koto Admin & Analytics Dashboard tracking MSME turnover, visitor trends, and moderation queues"
+          }
+        }
+      ]
+    },
+    {
+      id: "guguak-tabek-sarojo",
+      title: "Portal Resmi Digital Nagari Guguak Tabek Sarojo",
+      subtitle: {
+        id: "Portal Pemerintahan, Peta Partisipatif & Sentra Perajin Emas (IV Koto, Agam)",
+        en: "Official Nagari Governance, Participatory Map & Gold Craft Hub Portal"
+      },
+      category: "Programming & AI",
+      tags: ["Next.js", "Tailwind CSS", "Prisma ORM", "Neon PostgreSQL", "Leaflet.js", "Open-Meteo API", "Gemini AI"],
+      role: "Full-Stack Web & AI Engineer (KKN-PPM UGM)",
+      period: "KKN-PPM UGM 2027",
+      affiliation: "KKN-PPM UGM Periode II 2027 • Nagari Guguak Tabek Sarojo, Agam",
+      featured: true,
+      highlightBadge: {
+        id: "Live Proker KKN",
+        en: "Live KKN Project"
+      },
+      summary: {
+        id: "Portal pemerintahan & potensi nagari untuk Guguak Tabek Sarojo (pintu gerbang Kecamatan IV Koto & sentra perajin emas/sulaman). Dilengkapi penjelajah 3 jorong interaktif, fitur penitikan lokasi mandiri di peta interaktif (Click-to-Pin & GPS) yang terintegrasi Google Maps dengan sistem moderasi admin, etalase UMKM warga, informasi layanan publik/puskesmas, serta asisten virtual nagari.",
+        en: "Official governance and local potential portal for Nagari Guguak Tabek Sarojo (gateway of IV Koto District & gold/embroidery craft center). Features an interactive 3-jorong explorer, citizen Click-to-Pin & GPS map submission integrated with Google Maps and admin moderation, MSME showcases, public service/health center directories, and a Nagari virtual assistant."
+      },
+      details: {
+        id: [
+          "Merancang portal pemerintahan dan potensi nagari berbasis Next.js, Tailwind CSS, Prisma ORM, dan Neon PostgreSQL untuk Nagari Guguak Tabek Sarojo.",
+          "Menghadirkan penjelajah 3 jorong interaktif (Pakan Sinayan, Guguak Randah, Guguak Tinggi) serta fitur pemetaan partisipatif Click-to-Pin, GPS, dan tempel tautan Google Maps dengan sistem moderasi Wali Nagari/Admin.",
+          "Mengintegrasikan etalase sentra emas/sulaman & UMKM warga, direktori layanan publik dan UPTD Puskesmas, cuaca real-time Open-Meteo API & AQI, serta asisten virtual nagari (\"Uni AI\") berbasis Gemini."
+        ],
+        en: [
+          "Architected an official governance and economic showcase portal using Next.js, Tailwind CSS, Prisma ORM, and Neon PostgreSQL for Nagari Guguak Tabek Sarojo.",
+          "Implemented an interactive 3-jorong explorer and participatory mapping (Click-to-Pin, live GPS, and Google Maps link/coordinate parsing) backed by an Admin moderation dashboard.",
+          "Integrated gold craft & MSME catalogs, public school & health center directories, real-time Open-Meteo weather & AQI telemetry, and the Gemini-powered \"Uni AI\" assistant."
+        ]
+      },
+      demos: [
+        { label: "guguaktabeksarojo.vercel.app", url: "https://guguaktabeksarojo.vercel.app/" }
+      ],
+      thumbnail: "assets/GuguakTabekSarojo/dok1.png",
+      media: [
+        {
+          type: "image",
+          src: "assets/GuguakTabekSarojo/dok1.png",
+          caption: {
+            id: "Beranda Portal Digital Nagari Guguak Tabek Sarojo (cuaca & AQI real-time, profil 3 jorong, dan asisten Uni AI)",
+            en: "Nagari Guguak Tabek Sarojo portal homepage with live weather & AQI, 3-jorong stats, and Uni AI assistant"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/GuguakTabekSarojo/dok2.png",
+          caption: {
+            id: "Peta Interaktif & Penitikan Lokasi Partisipatif Nagari (Sentra Emas, UMKM, Wisata, Fasilitas Publik, Evakuasi)",
+            en: "Interactive Nagari Map with multi-category filters and participatory location pin directory"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/GuguakTabekSarojo/dok3.png",
+          caption: {
+            id: "Modal Ajukan Titik Lokasi Baru dengan fitur Click-to-Pin di peta Leaflet, GPS, dan parser link Google Maps",
+            en: "Submit New Location Pin modal supporting Leaflet Click-to-Pin, current GPS, and Google Maps link parsing"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/GuguakTabekSarojo/dok4.png",
+          caption: {
+            id: "Panel Admin Nagari Guguak Tabek Sarojo untuk moderasi pengajuan warga, edit koordinat pin, dan cek Google Maps",
+            en: "Nagari Admin Moderation Console to approve/reject citizen submissions and adjust map coordinates"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/GuguakTabekSarojo/dok5.png",
+          caption: {
+            id: "Direktori Layanan Publik, Pendidikan & Kesehatan 3 Jorong dengan koordinat terhubung Google Maps",
+            en: "Public Services, Education & Health Directory across 3 Jorong integrated with Google Maps"
           }
         }
       ]
@@ -957,8 +1163,8 @@ window.PORTFOLIO_DATA = {
     },
     {
       role: {
-        id: "Programmer Team Alfan (KRSTI) — Gadjah Mada Robotika Team (GRMT)",
-        en: "Programmer Team Alfan (KRSTI) — Gadjah Mada Robotics Team (GRMT)"
+        id: "Magang Programmer Team Alfan (KRSTI) — Gadjah Mada Robotika Team (GRMT)",
+        en: "Intern Programmer Team Alfan (KRSTI) — Gadjah Mada Robotics Team (GRMT)"
       },
       org: "Tim Robotika UGM • Yogyakarta",
       period: "Sep–Okt 2024, 2025",
@@ -1292,8 +1498,8 @@ window.PORTFOLIO_DATA = {
     "grmt-krsti": {
       badge: { id: "Robotika • GRMT KRSTI", en: "Robotics • GRMT KRSTI" },
       title: {
-        id: "Dokumentasi Programmer Team Alfan (KRSTI) — GRMT UGM",
-        en: "Programmer Team Alfan (KRSTI) — UGM Robotics Team Documentation"
+        id: "Dokumentasi Magang Programmer Team Alfan (KRSTI) — GRMT UGM",
+        en: "Intern Programmer Team Alfan (KRSTI) — GRMT UGM Documentation"
       },
       subtitle: {
         id: "Gadjah Mada Robotika Team (GRMT) • Sep–Okt 2024, 2025",

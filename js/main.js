@@ -418,6 +418,31 @@
       </div>`;
   }
 
+  function buildDemoAccountHtml(accounts, sectionLabel) {
+    if (!Array.isArray(accounts) || !accounts.length) return "";
+    const copyLabel = DATA.i18n[currentLang].smartbroilerModal.copyBtn;
+    return `
+      <div class="modal-section-block">
+        <div class="modal-section-label">${escapeHtml(sectionLabel)}</div>
+        <div class="cred-box">
+          ${accounts
+            .map(
+              (acc) => `
+            <div class="cred-row">
+              <div class="cred-info">
+                <span class="cred-label">${escapeHtml(acc.label[currentLang] || acc.label.id)}</span>
+                <code class="cred-value">${escapeHtml(acc.value)}</code>
+              </div>
+              <button type="button" class="btn btn-ghost btn-sm cred-copy-btn" data-copy-cred="${escapeHtml(acc.value)}">
+                <span>${escapeHtml(copyLabel)}</span>
+              </button>
+            </div>`
+            )
+            .join("")}
+        </div>
+      </div>`;
+  }
+
   function openProjectModal(projectId) {
     const project = DATA.featuredProjects.find((p) => p.id === projectId);
     if (!project) return;
@@ -448,6 +473,7 @@
 
     const galleryHtml = buildGalleryHtml(project.media, project.title, dict.galleryTitle);
     const sourceHtml = buildSourceFilesHtml(project.sourceFiles, dict.sourceTitle);
+    const demoAccountHtml = buildDemoAccountHtml(project.demoAccount, dict.demoAccountTitle);
     const externalHtml = buildExternalLinksHtml(project.externalLinks, dict.linksTitle);
 
     body.innerHTML = `
@@ -460,6 +486,7 @@
         ${project.tags.map((t) => `<span class="project-tag">${escapeHtml(t)}</span>`).join("")}
       </div>
       ${galleryHtml}
+      ${demoAccountHtml}
       ${sourceHtml}
       ${demoHtml}
       ${externalHtml}
@@ -786,9 +813,11 @@
       sbModal.addEventListener("click", (e) => {
         if (e.target === sbModal) closeSmartBroilerModal();
       });
-      sbModal.addEventListener("click", async (e) => {
-        const copyCredBtn = e.target.closest("[data-copy-cred]");
-        if (!copyCredBtn) return;
+    }
+
+    document.addEventListener("click", async (e) => {
+      const copyCredBtn = e.target.closest("[data-copy-cred]");
+      if (copyCredBtn) {
         const val = copyCredBtn.getAttribute("data-copy-cred");
         const sbDict = DATA.i18n[currentLang].smartbroilerModal;
         try {
@@ -805,10 +834,8 @@
           copyCredBtn.classList.remove("copied");
           if (span) span.textContent = DATA.i18n[currentLang].smartbroilerModal.copyBtn;
         }, 1800);
-      });
-    }
-
-    document.addEventListener("click", (e) => {
+        return;
+      }
       const sbTrigger = e.target.closest("[data-smartbroiler-demo]");
       if (sbTrigger) {
         e.preventDefault();
