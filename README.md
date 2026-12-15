@@ -23,8 +23,9 @@ Website portofolio modern, responsif, dan bertema gelap (cyber-blue) dalam Bahas
 
 - **Dwibahasa (`ID` / `EN`)**: Default Bahasa Indonesia dengan istilah teknis Bahasa Inggris standar industri, plus tombol switch ke Bahasa Inggris penuh.
 - **5 Pilar Keahlian Teknis**: Programming, IoT, Networking, AI, dan Cybersecurity dengan filter interaktif.
-- **8 Proyek Unggulan + Modal Detail**:
+- **10 Proyek Unggulan + Modal Detail**:
   - **SmartBroiler** (dokumentasi foto lapangan & tautan demo aktif: `https://smartbroiler.duckdns.org/`)
+  - **EduKoto Smart School Ecosystem** (AI Face Recognition, Android `.APK` & Web Desktop — `https://eduivkoto.vercel.app`)
   - **Portal Smart Nagari Tapak Koto** (KKN-PPM UGM 2027 — `https://tapakkoto.vercel.app/`)
   - **Portal Resmi Digital Nagari Guguak Tabek Sarojo** (KKN-PPM UGM 2027 — `https://guguaktabeksarojo.vercel.app/`)
   - **Sistem Informasi Terpadu Wisata Mandeh** (Proker KKN — `https://wisatamandehpessel.vercel.app/`)
@@ -32,6 +33,7 @@ Website portofolio modern, responsif, dan bertema gelap (cyber-blue) dalam Bahas
   - **SWIFT** — Smart Water Integrated Flow and Turbidity Technology
   - **WEFY** — Aplikasi Prakiraan Cuaca Berbasis OOP & MVC
   - **Sistem Tanda Tangan Digital Cerdas** — Deteksi tanda tangan palsu berbasis Linux
+  - **IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat** — Pertanian presisi berbasis IoT + galeri 8 video pengujian
 - **Rekam Jejak Lengkap**: Asisten Dosen Praktikum Teknik Telekomunikasi, Magang GRMT Team Alfan (KRSTI), LKTI POVVAF SV UGM, CTFtime (Rank 110/470), Huawei & Cisco Academy, serta pengalaman kerja & pengabdian.
 - **Zero-Build Static Architecture**: Tidak memerlukan `npm build` atau bundler rumit—langsung berjalan di browser, GitHub Pages, dan Vercel.
 

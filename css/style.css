@@ -1000,7 +1000,7 @@ ul {
 
 .other-projects-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 18px;
 }
 
@@ -1644,6 +1644,25 @@ textarea.form-control {
   font-size: 0.8rem;
   color: var(--text-secondary);
   line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.modal-media-title {
+  color: var(--text-primary);
+  font-family: var(--font-display);
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.modal-media-desc {
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+}
+
+.modal-media-video-card video {
+  max-height: 220px;
 }
 
 .source-files-grid {

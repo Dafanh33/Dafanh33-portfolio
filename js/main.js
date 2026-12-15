@@ -169,17 +169,20 @@
           const matchesFilter =
             activeProjectFilter === "all" ||
             proj.category.toLowerCase().includes(activeProjectFilter.toLowerCase());
-          const isWide = index === 0 && activeProjectFilter === "all";
+          const isWide = Boolean(proj.featuredWide) && activeProjectFilter === "all";
           const isLive = proj.demos && proj.demos.length > 0;
 
           const demoButtons = (proj.demos || [])
-            .map(
-              (demo, idx) => `
+            .map((demo, idx) => {
+              const btnText = demo.text
+                ? (demo.text[currentLang] || demo.text.id)
+                : `${idx === 0 ? dict.btnDemo : dict.btnDemoAlt} (${demo.label})`;
+              return `
               <a href="${escapeHtml(demo.url)}" target="_blank" rel="noopener noreferrer" class="btn ${idx === 0 ? "btn-primary" : "btn-secondary"} btn-sm" ${proj.id === "smartbroiler" ? 'data-smartbroiler-demo="true"' : ""}>
-                <span>${idx === 0 ? escapeHtml(dict.btnDemo) : escapeHtml(dict.btnDemoAlt)} (${escapeHtml(demo.label)})</span>
+                <span>${escapeHtml(btnText)}</span>
                 ${ICONS.external}
-              </a>`
-            )
+              </a>`;
+            })
             .join("");
 
           const mediaList = proj.media || [];
@@ -345,22 +348,28 @@
 
   function buildGalleryHtml(media, titleText, sectionLabel) {
     if (!Array.isArray(media) || !media.length) return "";
+    const allVideos = media.every((m) => m.type === "video");
     return `
       <div class="modal-section-block">
         <div class="modal-section-label">${escapeHtml(sectionLabel)}</div>
-        <div class="modal-gallery">
+        <div class="modal-gallery ${allVideos ? "modal-gallery-videos" : ""}">
           ${media
             .map((item) => {
               const cap = (item.caption && (item.caption[currentLang] || item.caption.id)) || titleText;
+              const vidTitle = item.title ? (item.title[currentLang] || item.title.id) : "";
               const src = encodeURI(item.src);
               if (item.type === "video") {
                 const posterAttr = item.poster ? `poster="${escapeHtml(encodeURI(item.poster))}"` : "";
+                const cardClass = allVideos ? "modal-media-item modal-media-video-card" : "modal-media-item modal-media-video";
+                const captionHtml = vidTitle
+                  ? `<strong class="modal-media-title">${escapeHtml(vidTitle)}</strong><span class="modal-media-desc">${escapeHtml(cap)}</span>`
+                  : escapeHtml(cap);
                 return `
-                <figure class="modal-media-item modal-media-video">
+                <figure class="${cardClass}">
                   <video controls playsinline preload="metadata" ${posterAttr}>
                     <source src="${escapeHtml(src)}" type="video/mp4" />
                   </video>
-                  <figcaption>${escapeHtml(cap)}</figcaption>
+                  <figcaption>${captionHtml}</figcaption>
                 </figure>`;
               }
               return `
@@ -461,13 +470,16 @@
 
     const demoHtml = (project.demos || []).length
       ? `<div class="project-actions">${project.demos
-          .map(
-            (d, i) => `
+          .map((d, i) => {
+            const btnText = d.text
+              ? (d.text[currentLang] || d.text.id)
+              : `${i === 0 ? dict.btnDemo : dict.btnDemoAlt} (${d.label})`;
+            return `
             <a href="${escapeHtml(d.url)}" target="_blank" rel="noopener noreferrer" class="btn ${i === 0 ? "btn-primary" : "btn-secondary"} btn-sm" ${project.id === "smartbroiler" ? 'data-smartbroiler-demo="true"' : ""}>
-              <span>${escapeHtml(i === 0 ? dict.btnDemo : dict.btnDemoAlt)} (${escapeHtml(d.label)})</span>
+              <span>${escapeHtml(btnText)}</span>
               ${ICONS.external}
-            </a>`
-          )
+            </a>`;
+          })
           .join("")}</div>`
       : "";
 

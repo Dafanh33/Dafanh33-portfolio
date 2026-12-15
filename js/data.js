@@ -19,8 +19,8 @@ window.PORTFOLIO_DATA = {
     links: {
       github: "https://github.com/Dafanh33",
       githubHandle: "Dafanh33",
-      linkedin: "https://www.linkedin.com/in/dafa-novran-hasjrullah",
-      linkedinHandle: "dafa-novran-hasjrullah",
+      linkedin: "https://www.linkedin.com/in/dafa-novran-hasjrullah-026a54329",
+      linkedinHandle: "dafa-novran-hasjrullah-026a54329",
       instagram: "https://www.instagram.com/dafa_nh33",
       instagramHandle: "@dafa_nh33",
       smartbroilerMain: "https://smartbroiler.duckdns.org/"
@@ -77,7 +77,7 @@ window.PORTFOLIO_DATA = {
         eyebrow: "03 // KARYA & INOVASI",
         title: "Proyek Unggulan",
         lead:
-          "Delapan proyek utama di bidang IoT, ekosistem digital nagari berbasis Next.js & PostgreSQL, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, OOP desktop, dan keamanan informasi.",
+          "Sepuluh proyek utama di bidang IoT & pertanian presisi, AI biometrik lintas platform, ekosistem digital nagari berbasis Next.js & PostgreSQL, Autonomous Surface Vessel (AI), sistem monitoring kualitas air, OOP desktop, dan keamanan informasi.",
         otherTitle: "Proyek Akademik & Eksplorasi Lainnya",
         btnDetail: "Detail Proyek",
         btnDemo: "Buka Demo",
@@ -211,7 +211,7 @@ window.PORTFOLIO_DATA = {
         eyebrow: "03 // FEATURED WORK",
         title: "Featured Projects",
         lead:
-          "Eight flagship projects spanning IoT monitoring, Next.js & PostgreSQL smart village ecosystems, Autonomous Surface Vessel (AI), smart water quality telemetry, OOP apps, and digital security.",
+          "Ten flagship projects spanning IoT & precision agriculture, cross-platform AI biometrics, Next.js & PostgreSQL smart village ecosystems, Autonomous Surface Vessel (AI), smart water quality telemetry, OOP apps, and digital security.",
         otherTitle: "Additional Academic Projects",
         btnDetail: "Project Details",
         btnDemo: "Live Demo",
@@ -473,6 +473,7 @@ window.PORTFOLIO_DATA = {
       period: "Agt 2026 – Des 2026",
       affiliation: "Proyek Mandiri Lintas Disiplin Ilmu, UGM • Yogyakarta",
       featured: true,
+      featuredWide: true,
       highlightBadge: {
         id: "Live Production Demo",
         en: "Live Production Demo"
@@ -544,6 +545,94 @@ window.PORTFOLIO_DATA = {
           caption: {
             id: "Perakitan rangkaian PCB perfboard, wiring sensor, dan modul Micro SD Card data logger",
             en: "Custom perfboard wiring, sensor integration, and Micro SD Card local data logger module"
+          }
+        }
+      ]
+    },
+    {
+      id: "edukoto",
+      title: "EduKoto Smart School Ecosystem",
+      subtitle: {
+        id: "Aplikasi Android (.APK) & Web Desktop Sekolah Pintar Terpadu Kecamatan IV Koto",
+        en: "Cross-Platform Smart School Ecosystem (Android .APK & Desktop Web) for IV Koto"
+      },
+      category: "AI & Programming",
+      tags: ["AI Face Recognition", "Android .APK", "Next.js", "Neon PostgreSQL", "E-Learning LMS", "EduMeet", "EduBot AI", "Anti-Bullying"],
+      role: "Full-Stack & AI Engineer (KKN-PPM UGM)",
+      period: "KKN-PPM UGM 2027",
+      affiliation: "KKN-PPM UGM Periode II 2027 • Prioritas Nagari Koto Gadang & Guguak Tabek Sarojo",
+      featured: true,
+      featuredWide: true,
+      highlightBadge: {
+        id: "AI Biometrics & Cross-Platform App · KKN-PPM UGM 2027",
+        en: "AI Biometrics & Cross-Platform App · KKN-PPM UGM 2027"
+      },
+      summary: {
+        id: "Ekosistem sekolah pintar lintas perangkat (Android .apk & Web Desktop) untuk Kecamatan IV Koto (prioritas Nagari Koto Gadang & Guguak Tabek Sarojo) yang dilengkapi Absensi Pengenalan Wajah AI 3-Sudut (<0,3 detik) dengan suara TTS berbasis gender & presisi keterlambatan detik, E-Learning (LMS), Ruang Chat Kelas, EduMeet (Video Conference), Asisten EduBot AI, dan Kanal Pelaporan Anti-Bullying terintegrasi database cloud Neon PostgreSQL.",
+        en: "Cross-platform smart school ecosystem (Android .apk & Desktop Web) for IV Koto District (prioritizing Nagari Koto Gadang & Guguak Tabek Sarojo) featuring 3-Angle AI Face Recognition Attendance (<0.3s) with gender-aware TTS voice & second-level lateness precision, E-Learning (LMS), Class Chat, EduMeet Video Conferencing, EduBot AI Assistant, and an Anti-Bullying Reporting Channel synced to Neon PostgreSQL cloud."
+      },
+      details: {
+        id: [
+          "Membangun ekosistem sekolah pintar lintas platform (aplikasi Android .apk & Web Desktop) dengan dukungan multi-portal 7 sekolah prioritas di Nagari Koto Gadang dan Guguak Tabek Sarojo.",
+          "Mengimplementasikan Absensi Pengenalan Wajah AI 3-Sudut berkecepatan <0,3 detik (1 wajah = 1 akun) dilengkapi respons suara TTS berbasis gender, pencatatan presisi keterlambatan hingga satuan detik, dan log kehadiran CRUD real-time.",
+          "Menyediakan modul terpadu E-Learning (LMS), Jurnal Harian Siswa, Ruang Chat Kelas, EduMeet (Video Conference), Asisten EduBot AI, serta Kanal Safe-School Anti-Bullying (mode anonim penuh & dashboard Guru BK) yang seluruhnya terintegrasi ke database cloud Neon PostgreSQL."
+        ],
+        en: [
+          "Engineered a cross-platform smart school ecosystem (Android .apk & Desktop Web) supporting multi-portal access across 7 priority schools in Nagari Koto Gadang and Guguak Tabek Sarojo.",
+          "Implemented 3-Angle AI Face Recognition Attendance (<0.3s, 1-face-1-account verification) with gender-based TTS voice feedback, second-level lateness tracking, and real-time CRUD attendance logs.",
+          "Integrated E-Learning (LMS), Daily Student Journals, Class Chat Rooms, EduMeet Video Conferencing, EduBot AI Assistant, and an Anonymous Safe-School Anti-Bullying Channel with counselor dashboard backed by Neon PostgreSQL."
+        ]
+      },
+      demos: [
+        {
+          label: "APK",
+          text: {
+            id: "Download Aplikasi HP (.APK)",
+            en: "Download Android App (.APK)"
+          },
+          url: "https://drive.google.com/file/d/1HwvzOzHGMJQHOoeYjylnHOr71b435ieJ/view?usp=sharing"
+        },
+        {
+          label: "eduivkoto.vercel.app",
+          text: {
+            id: "Buka Versi Laptop (Website)",
+            en: "Open Desktop Version (Website)"
+          },
+          url: "https://eduivkoto.vercel.app"
+        }
+      ],
+      thumbnail: "assets/Edu-IV Koto/Absensi Face Recognition.png",
+      media: [
+        {
+          type: "image",
+          src: "assets/Edu-IV Koto/Halaman Login.png",
+          caption: {
+            id: "Halaman Login & pemilihan multi-portal 7 sekolah prioritas Kecamatan IV Koto (Nagari Koto Gadang & Guguak Tabek Sarojo)",
+            en: "Login & multi-portal selector for 7 priority schools across IV Koto District (Koto Gadang & Guguak Tabek Sarojo)"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/Edu-IV Koto/Login Super Admin.png",
+          caption: {
+            id: "Dashboard Super Admin EduKoto — ringkasan kehadiran harian, akses cepat Lapor Perundungan, kelas digital, dan etalase kegiatan sekolah",
+            en: "EduKoto Super Admin Dashboard — daily attendance metrics, quick anti-bullying alert banner, digital classes, and school activity showcase"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/Edu-IV Koto/Absensi Face Recognition.png",
+          caption: {
+            id: "Modul Absensi Wajah AI 3-Sudut (<0,3 detik) dengan suara TTS gender, presisi keterlambatan detik, dan log kehadiran real-time",
+            en: "3-Angle AI Face Recognition Attendance (<0.3s) with gender TTS voice, second-precision lateness tracking, and real-time CRUD logs"
+          }
+        },
+        {
+          type: "image",
+          src: "assets/Edu-IV Koto/Sistem Pelaporan Bullying.png",
+          caption: {
+            id: "Kanal Safe-School Anti-Bullying dengan mode anonim penuh, pelacakan kode rahasia, dan dashboard tindak lanjut Guru BK",
+            en: "Safe-School Anti-Bullying Channel supporting full anonymity, secret tracking codes, and counselor follow-up dashboard"
           }
         }
       ]
@@ -1082,19 +1171,143 @@ window.PORTFOLIO_DATA = {
         ]
       },
       demos: []
+    },
+    {
+      id: "iot-tomat",
+      title: "IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat",
+      subtitle: {
+        id: "Sistem Otomasi Pertanian Presisi Berbasis IoT, Sensor & Aktuator",
+        en: "IoT Precision Agriculture: Real-Time Soil Moisture Monitoring & Automated Pest Deterrent"
+      },
+      category: "IoT",
+      tags: ["IoT", "Precision Agriculture", "Soil Moisture Sensor", "Automated Pest Deterrent", "Microcontroller", "Telemetry Dashboard"],
+      role: "Programmer & Perakit Perangkat IoT",
+      period: "2025",
+      affiliation: "Mata Kuliah Rancangan dan Aplikasi IoT • DTEDI, Sekolah Vokasi UGM",
+      featured: true,
+      highlightBadge: {
+        id: "IoT Precision Agriculture",
+        en: "IoT Precision Agriculture"
+      },
+      summary: {
+        id: "Sistem otomasi pertanian presisi berbasis mikrokontroler dan Internet of Things (IoT) untuk memantau kadar kelembapan tanah secara real-time melalui dashboard sekaligus mengoperasikan mekanisme pengusir hama otomatis berbasis sensor dan aktuator guna meningkatkan produktivitas budidaya tanaman tomat.",
+        en: "Microcontroller and IoT-based precision agriculture automation system that monitors soil moisture levels in real time via a web dashboard while operating an automated sensor-and-actuator pest deterrent mechanism to boost tomato crop productivity."
+      },
+      details: {
+        id: [
+          "Merancang arsitektur perangkat keras dan firmware mikrokontroler untuk akuisisi data kelembapan tanah secara kontinu guna menjaga kondisi irigasi optimal pada media tanam tomat.",
+          "Mengintegrasikan modul sensor deteksi dan aktuator pengusir hama otomatis yang aktif secara responsif untuk melindungi tanaman tomat dari gangguan hama lapangan.",
+          "Menghubungkan perangkat ke dashboard monitoring real-time serta melaksanakan rangkaian validasi berlapis mulai dari pengenalan alat, pra-uji coba, hingga skenario Uji Coba 1 (A–B) dan Uji Coba 2 (A–C)."
+        ],
+        en: [
+          "Designed hardware architecture and microcontroller firmware for continuous soil moisture telemetry to maintain optimal irrigation conditions for tomato cultivation.",
+          "Integrated detection sensors with automated pest-deterrent actuators that trigger responsively to protect tomato crops from field pests.",
+          "Connected the IoT node to a real-time monitoring dashboard and executed multi-stage validation from hardware walkthroughs and pre-trials through Test Phase 1 (A–B) and Test Phase 2 (A–C)."
+        ]
+      },
+      demos: [],
+      media: [
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/dashboard.mp4",
+          title: {
+            id: "1. Dashboard Monitoring Real-Time",
+            en: "1. Real-Time Monitoring Dashboard"
+          },
+          caption: {
+            id: "Tampilan dashboard pemantauan kadar kelembapan tanah dan status perangkat IoT secara langsung.",
+            en: "Live web dashboard displaying real-time soil moisture readings and IoT device status."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Pengenalan Alat dan Sensor.mp4",
+          title: {
+            id: "2. Pengenalan Alat dan Sensor",
+            en: "2. Hardware & Sensor Walkthrough"
+          },
+          caption: {
+            id: "Penjelasan komponen mikrokontroler, sensor kelembapan tanah, modul deteksi, dan aktuator pengusir hama.",
+            en: "Walkthrough of the microcontroller unit, soil moisture sensor, detection module, and pest-deterrent actuator."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Pra uji coba.mp4",
+          title: {
+            id: "3. Tahap Pra Uji Coba",
+            en: "3. Pre-Trial Preparation"
+          },
+          caption: {
+            id: "Persiapan rangkaian, kalibrasi awal sensor, dan verifikasi konektivitas sebelum pengujian lapangan.",
+            en: "Circuit preparation, initial sensor calibration, and connectivity checks prior to field trials."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Uji coba 1 A.mp4",
+          title: {
+            id: "4. Uji Coba 1 — Skenario A",
+            en: "4. Trial Phase 1 — Scenario A"
+          },
+          caption: {
+            id: "Pengujian fungsional tahap pertama untuk pembacaan respons sensor kelembapan tanah.",
+            en: "First-stage functional test evaluating soil moisture sensor responsiveness."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Uji coba 1 B.mp4",
+          title: {
+            id: "5. Uji Coba 1 — Skenario B",
+            en: "5. Trial Phase 1 — Scenario B"
+          },
+          caption: {
+            id: "Lanjutan pengujian tahap pertama untuk memvalidasi pemicu aktuator pengusir hama otomatis.",
+            en: "Follow-up phase-1 trial validating automated pest-deterrent actuator triggering."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Uji coba 2 A.mp4",
+          title: {
+            id: "6. Uji Coba 2 — Skenario A",
+            en: "6. Trial Phase 2 — Scenario A"
+          },
+          caption: {
+            id: "Pengujian integrasi tahap kedua pada media tanaman tomat dengan variasi kondisi kelembapan.",
+            en: "Second-stage integration test on tomato crops under varying soil moisture conditions."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Uji coba 2 B.mp4",
+          title: {
+            id: "7. Uji Coba 2 — Skenario B",
+            en: "7. Trial Phase 2 — Scenario B"
+          },
+          caption: {
+            id: "Evaluasi kestabilan kerja sensor-aktuator dan transmisi telemetri pada skenario uji 2B.",
+            en: "Evaluation of sensor-actuator stability and telemetry transmission during scenario 2B."
+          }
+        },
+        {
+          type: "video",
+          src: "assets/IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat/Uji coba 2 C.mp4",
+          title: {
+            id: "8. Uji Coba 2 — Skenario C",
+            en: "8. Trial Phase 2 — Scenario C"
+          },
+          caption: {
+            id: "Pengujian akhir skenario 2C untuk memastikan keandalan sistem monitoring dan pengusir hama terpadu.",
+            en: "Final scenario 2C validation confirming end-to-end monitoring and pest-deterrent reliability."
+          }
+        }
+      ]
     }
   ],
 
   additionalProjects: [
-    {
-      title: "IoT Monitoring Kelembapan Tanah & Pengusir Hama Tomat",
-      role: "Programmer & Perakit Perangkat IoT",
-      context: "Mata Kuliah Rancangan dan Aplikasi IoT • DTEDI SV UGM",
-      desc: {
-        id: "Merakit perangkat IoT dan menulis kode program untuk memantau kelembapan tanah sekaligus mengendalikan mekanisme pengusir hama pada tanaman tomat.",
-        en: "Assembled IoT hardware and firmware to monitor soil moisture and trigger automated pest-repelling mechanisms for tomato crops."
-      }
-    },
     {
       title: "Sistem Monitoring Gizi dan BMI Berbasis Desktop",
       role: "Ketua Tim & Programmer (Python)",
