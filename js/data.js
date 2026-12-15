@@ -590,7 +590,7 @@ window.PORTFOLIO_DATA = {
             id: "Download Aplikasi HP (.APK)",
             en: "Download Android App (.APK)"
           },
-          url: "https://drive.google.com/file/d/1HwvzOzHGMJQHOoeYjylnHOr71b435ieJ/view?usp=sharing"
+          url: "https://drive.google.com/drive/folders/1fe_N-iPiXDZAmw9UsaCB9MHyZFARY2Gy?usp=drive_link"
         },
         {
           label: "eduivkoto.vercel.app",
