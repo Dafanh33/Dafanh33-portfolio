@@ -24,7 +24,7 @@ Website portofolio modern, responsif, dan bertema gelap (cyber-blue) dalam Bahas
 - **Dwibahasa (`ID` / `EN`)**: Default Bahasa Indonesia dengan istilah teknis Bahasa Inggris standar industri, plus tombol switch ke Bahasa Inggris penuh.
 - **5 Pilar Keahlian Teknis**: Programming, IoT, Networking, AI, dan Cybersecurity dengan filter interaktif.
 - **10 Proyek Unggulan + Modal Detail**:
-  - **SmartBroiler** (dokumentasi foto lapangan & tautan demo aktif: `https://smartbroiler.duckdns.org/`)
+  - **SmartBroiler** (dokumentasi foto lapangan & tautan demo aktif: `https://broilabs.trpl.space`)
   - **EduKoto Smart School Ecosystem** (AI Face Recognition, Android `.APK` & Web Desktop — `https://eduivkoto.vercel.app`)
   - **Portal Smart Nagari Tapak Koto** (KKN-PPM UGM 2027 — `https://tapakkoto.vercel.app/`)
   - **Portal Resmi Digital Nagari Guguak Tabek Sarojo** (KKN-PPM UGM 2027 — `https://guguaktabeksarojo.vercel.app/`)

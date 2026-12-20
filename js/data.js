@@ -23,7 +23,7 @@ window.PORTFOLIO_DATA = {
       linkedinHandle: "dafa-novran-hasjrullah-026a54329",
       instagram: "https://www.instagram.com/dafa_nh33",
       instagramHandle: "@dafa_nh33",
-      smartbroilerMain: "https://smartbroiler.duckdns.org/"
+      smartbroilerMain: "https://broilabs.trpl.space"
     }
   },
 
@@ -495,7 +495,7 @@ window.PORTFOLIO_DATA = {
         ]
       },
       demos: [
-        { label: "smartbroiler.duckdns.org", url: "https://smartbroiler.duckdns.org/" }
+        { label: "broilabs.trpl.space", url: "https://broilabs.trpl.space" }
       ],
       thumbnail: "assets/SmartBroiler/dok3.jpg",
       media: [
